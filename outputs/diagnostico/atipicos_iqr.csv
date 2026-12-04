@@ -1,0 +1,9 @@
+columna,min,q1,mediana,q3,p99,max,pct_atipicos_IQR,asimetria,tasa_<30_atipicos,tasa_<30_resto
+time_in_hospital,1,2.0,4.0,6.0,14.0,14,2.21,1.13,12.61,11.13
+num_lab_procedures,1,31.0,44.0,57.0,85.0,132,0.14,-0.24,11.19,11.16
+num_procedures,0,0.0,1.0,2.0,6.0,6,4.87,1.32,9.59,11.24
+num_medications,1,10.0,15.0,20.0,43.0,81,2.51,1.33,12.2,11.13
+number_diagnoses,1,6.0,8.0,9.0,9.0,16,0.28,-0.88,7.12,11.17
+number_outpatient,0,0.0,0.0,0.0,5.0,42,16.45,8.83,13.63,10.67
+number_emergency,0,0.0,0.0,0.0,3.0,76,11.19,22.86,16.6,10.47
+number_inpatient,0,0.0,0.0,1.0,6.0,21,6.93,3.61,25.66,10.08

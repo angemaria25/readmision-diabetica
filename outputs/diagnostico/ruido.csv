@@ -1,0 +1,12 @@
+comprobacion,n_filas,pct
+Filas duplicadas exactas,0,0.0
+encounter_id repetido,0,0.0
+gender = Unknown/Invalid,3,0.003
+Alta por fallecimiento/hospicio (no puede reingresar),2423,2.381
+Fallecido/hospicio con readmitted != NO (inconsistente),86,0.085
+diag_1: código no numérico ni V/E (inválido),0,0.0
+diag_2: código no numérico ni V/E (inválido),0,0.0
+diag_3: código no numérico ni V/E (inválido),0,0.0
+"time_in_hospital fuera de [1, 14]",0,0.0
+num_medications = 0 con diabetesMed = Yes,0,0.0
+change = Ch sin ningún fármaco Up/Down,19308,18.973

@@ -1,0 +1,10 @@
+variable,edad,tipo_ingreso,origen_ingreso,destino_alta,pagador_falta,ingresos_previos>0
+weight,0.023,0.097,0.115,0.06,0.044,0.002
+payer_code,0.099,0.3,0.274,0.296,1.0,0.021
+medical_specialty,0.054,0.301,0.205,0.162,0.137,0.009
+race,0.01,0.051,0.178,0.045,0.048,0.043
+A1Cresult (no medido),0.133,0.1,0.113,0.066,0.009,0.079
+max_glu_serum (no medido),0.049,0.588,0.624,0.192,0.119,0.019
+admission_type_id (desconocido),0.024,1.0,0.683,0.309,0.207,0.014
+discharge_disposition_id (desconocido),0.029,0.163,0.133,1.0,0.269,0.007
+admission_source_id (desconocido),0.031,0.675,1.0,0.171,0.191,0.009

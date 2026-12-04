@@ -1,0 +1,44 @@
+{
+  "seed": 42,
+  "python": "3.12.9",
+  "sklearn": "1.9.1",
+  "n_train": 79567,
+  "n_test": 19773,
+  "pacientes_train": 55989,
+  "pacientes_test": 13998,
+  "prevalencia_train": 0.114,
+  "prevalencia_test": 0.1135,
+  "n_features_tras_preprocesar": 153,
+  "folds_cv": [
+    {
+      "fold": 0,
+      "n_train": 63651,
+      "n_val": 15916,
+      "prev_val": 0.114
+    },
+    {
+      "fold": 1,
+      "n_train": 63654,
+      "n_val": 15913,
+      "prev_val": 0.114
+    },
+    {
+      "fold": 2,
+      "n_train": 63654,
+      "n_val": 15913,
+      "prev_val": 0.114
+    },
+    {
+      "fold": 3,
+      "n_train": 63654,
+      "n_val": 15913,
+      "prev_val": 0.114
+    },
+    {
+      "fold": 4,
+      "n_train": 63655,
+      "n_val": 15912,
+      "prev_val": 0.1139
+    }
+  ]
+}

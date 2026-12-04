@@ -1,0 +1,4 @@
+{
+  "modelo_elegido": "logreg",
+  "motivo": "'logreg' no se distingue de 'hgb' (p Holm = 0.389) y es más simple"
+}

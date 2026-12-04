@@ -1,0 +1,10 @@
+variable,pct_ausente,tasa_<30_si_ausente,tasa_<30_si_presente,V_cramer,p_valor
+weight,96.86,11.16,11.17,0.0,0.9900964384137054
+payer_code,39.56,11.49,10.94,0.0086,0.006187137424956596
+medical_specialty,49.08,11.57,10.76,0.0129,3.83881684688228e-05
+race,2.23,8.27,11.23,0.0139,9.694250724876068e-06
+A1Cresult (no medido),83.28,11.42,9.85,0.0187,2.611835857012914e-09
+max_glu_serum (no medido),94.75,11.09,12.36,0.009,0.004061072005750798
+admission_type_id (desconocido),10.22,10.66,11.22,0.0054,0.08626428634971314
+discharge_disposition_id (desconocido),4.6,11.77,11.13,0.0043,0.1722969975149447
+admission_source_id (desconocido),6.94,10.49,11.21,0.0059,0.06190852667919637

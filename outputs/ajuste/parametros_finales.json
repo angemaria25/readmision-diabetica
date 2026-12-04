@@ -1,0 +1,36 @@
+{
+  "arbol": {
+    "recall@10_cv_interna": 0.2177,
+    "parametros": {
+      "min_samples_leaf": 500,
+      "max_depth": 6,
+      "criterion": "entropy"
+    }
+  },
+  "logreg": {
+    "recall@10_cv_interna": 0.2288,
+    "parametros": {
+      "C": 0.679657809075816,
+      "cat__min_frequency": 0.005
+    }
+  },
+  "rf": {
+    "recall@10_cv_interna": 0.2369,
+    "parametros": {
+      "n_estimators": 300,
+      "min_samples_leaf": 20,
+      "max_features": 0.2,
+      "max_depth": 16
+    }
+  },
+  "hgb": {
+    "recall@10_cv_interna": 0.238,
+    "parametros": {
+      "l2_regularization": 0.0,
+      "learning_rate": 0.06358606736176979,
+      "max_iter": 200,
+      "max_leaf_nodes": 15,
+      "min_samples_leaf": 20
+    }
+  }
+}

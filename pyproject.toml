@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "readmision-diabetes-eia"
+version = "0.1.0"
+description = "Proyecto 2 - Estudio experimental: reingreso hospitalario <30 dias en pacientes diabeticos"
+readme = "README.md"
+authors = [{ name = "Angélica María Martínez Céspedez" }]
+requires-python = ">=3.11"
+dependencies = [
+    "numpy==2.5.5",
+    "pandas==3.1.2",
+    "scikit-learn==1.9.1",
+    "scipy==1.18.1",
+    "matplotlib==3.11.2",
+    "tabulate==0.10.0",
+]
+
+[project.optional-dependencies]
+notebook = ["ipykernel==7.4.0"]
+
+[project.scripts]
+readmision = "readmision.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+*.egg-info/
+build/
+dist/
+.ipynb_checkpoints/
+
+# Modelos entrenados (se regeneran con: python -m readmision.cli tune)
+outputs/modelos/
